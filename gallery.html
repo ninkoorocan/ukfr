@@ -12,16 +12,18 @@
 <link href="assets/vendor/bootstrap.min.css" rel="stylesheet"/>
 <link href="assets/css/style.css" rel="stylesheet"/>
 <script>
-// Ранняя установка темы из localStorage — без мерцания при загрузке
+// Ранняя установка темы: по умолчанию светлая, выбор пользователя
+// сохраняется в localStorage — без мерцания при загрузке
 (function () {
+    var t = 'light';
     try {
-        var t = localStorage.getItem('fregat-theme')
-            || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', t);
-        if (localStorage.getItem('fregat-a11y') === '1') {
-            document.documentElement.setAttribute('data-a11y', '1');
-        }
-    } catch (e) { /* localStorage недоступен */ }
+        var saved = localStorage.getItem('fregat-theme');
+        if (saved === 'light' || saved === 'dark') { t = saved; }
+    } catch (e) { /* localStorage недоступен — светлая тема */ }
+    document.documentElement.setAttribute('data-theme', t);
+    if (localStorage.getItem('fregat-a11y') === '1') {
+        document.documentElement.setAttribute('data-a11y', '1');
+    }
 })();
 </script>
 </head>
@@ -148,7 +150,6 @@
 </div>
 </div>
 </div>
-</div><!-- /.main-content -->
 <footer class="site-footer">
 <div class="container-xxl">
 <div class="glass-panel footer-panel">
@@ -187,7 +188,7 @@
 </div>
 </div>
 </footer>
-<!-- /.page-canvas -->
+</div><!-- /.page-canvas -->
 <script src="assets/vendor/bootstrap.bundle.min.js"></script>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/static-app.js"></script></body>

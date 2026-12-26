@@ -47,9 +47,22 @@
     --glass-inner:       inset 0 1px 0 rgba(255, 255, 255, 0.12);
 
     --text:              #eef2fa;
-    --text-muted:        #a7b2c8;
+    --text-muted:        #b7c2d8;
     --divider:           rgba(255, 255, 255, 0.14);
     --accent-soft:       rgba(10, 132, 255, 0.22);
+
+    /* Серый вторичный текст Bootstrap 5.3 на тёмном фоне становится
+       светло-серым: без этого он сливается с тёмно-синим фоном */
+    --bs-secondary-color: var(--text-muted);
+}
+
+[data-theme="dark"] .text-muted {
+    color: var(--text-muted) !important;
+}
+
+[data-theme="dark"] ::placeholder {
+    color: var(--text-muted);
+    opacity: .85;
 }
 
 /* ---------- Фон страницы: плавные градиенты, как обои macOS ---------- */
