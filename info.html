@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Общая информация — ООО УК «Фрегат»</title>
+<meta content="Общая информация для жителей: доступ к личному кабинету, правила проживания, пожарная безопасность, оплата и начисления ЖКУ, платные услуги, лицензия." name="description"/>
+<meta content="общая информация, правила проживания, пожарная безопасность, оплата ЖКУ, пени, платные услуги, переустройство помещения" name="keywords"/>
+<meta content="ООО «Управляющая компания «Фрегат»" name="author"/>
+<link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/vendor/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<script>
+// Ранняя установка темы из localStorage — без мерцания при загрузке
+(function () {
+    try {
+        var t = localStorage.getItem('fregat-theme')
+            || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('fregat-a11y') === '1') {
+            document.documentElement.setAttribute('data-a11y', '1');
+        }
+    } catch (e) { /* localStorage недоступен */ }
+})();
+</script>
+</head>
+<body data-static-page="info">
+<a class="visually-hidden-focusable" href="#main">Перейти к основному содержанию</a>
+<div class="page-canvas">
+<header class="site-topbar">
+<div class="container-xxl">
+<nav class="glass-nav navbar navbar-expand-lg">
+<a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+<img alt="Логотип ООО УК «Фрегат»" height="34" src="assets/img/logo.svg" width="34"/>
+<span class="brand-text">УК «Фрегат»</span>
+</a>
+<div class="d-flex align-items-center gap-2 topbar-actions order-lg-3 ms-auto ms-lg-0">
+<button aria-pressed="false" class="icon-btn" id="a11yToggle" title="Версия для слабовидящих" type="button">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20">
+<circle cx="12" cy="5" r="2.4"></circle><path d="M4.5 9.5h15"></path>
+<path d="M9 9.5v10M15 9.5v10M9 13.5h6"></path>
+</svg>
+</button>
+<button aria-pressed="false" class="icon-btn" id="themeToggle" title="Светлая и тёмная тема" type="button">
+<svg aria-hidden="true" class="icon-sun" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20">
+<circle cx="12" cy="12" r="4"></circle>
+<path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"></path>
+</svg>
+<svg aria-hidden="true" class="icon-moon" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20">
+<path d="M20 13.5A8 8 0 1 1 10.5 4 6.5 6.5 0 0 0 20 13.5z"></path>
+</svg>
+</button>
+<a class="btn-glass btn-glass-primary btn-sm-glass" data-auth-link="1" href="login.html">Войти</a>
+</div>
+<button aria-controls="mobileNav" aria-label="Открыть меню" class="navbar-toggler glass-toggler order-lg-4" data-bs-target="#mobileNav" data-bs-toggle="offcanvas" type="button">
+<span></span><span></span><span></span>
+</button>
+<div class="collapse navbar-collapse order-lg-2 flex-lg-grow-1">
+<ul class="navbar-nav mx-auto gap-1">
+<li class="nav-item">
+<a class="nav-link" href="index.html">Главная</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="about.html">О компании</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="houses.html">Дома</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="news.html">Новости</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" href="info.html">Информация</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="disclosure.html">Раскрытие информации</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="gallery.html">Галерея</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="contacts.html">Контакты</a>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+</header>
+<div aria-label="Меню сайта" class="offcanvas offcanvas-end glass-offcanvas" id="mobileNav" tabindex="-1">
+<div class="offcanvas-header">
+<span class="brand-text">УК «Фрегат»</span>
+<button aria-label="Закрыть" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body">
+<ul class="nav flex-column gap-1">
+<li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">О компании</a></li>
+<li class="nav-item"><a class="nav-link" href="houses.html">Дома</a></li>
+<li class="nav-item"><a class="nav-link" href="news.html">Новости</a></li>
+<li class="nav-item"><a class="nav-link" href="info.html">Информация</a></li>
+<li class="nav-item"><a class="nav-link" href="disclosure.html">Раскрытие информации</a></li>
+<li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+<li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+<li class="nav-item"><a class="nav-link" data-auth-link="1" href="cabinet.html">Личный кабинет</a></li>
+</ul>
+</div>
+</div>
+<div class="container-xxl main-content" id="main">
+<h1 class="section-title">Общая информация</h1>
+<p class="section-sub">Инструкции, правила и памятки для жителей домов, находящихся в управлении ООО УК «Фрегат».</p>
+<div class="row g-4">
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">01.09.2025</span>
+<h2 class="fs-5 fw-bold mt-2">Как получить доступ к Личному кабинету</h2>
+<p class="text-muted mb-3">Пошаговая инструкция по регистрации и входу в личный кабинет жителя.</p>
+<a class="btn-glass btn-sm-glass" href="article-lichnyi-kabinet.html">Читать</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">15.08.2025</span>
+<h2 class="fs-5 fw-bold mt-2">Правила проживания в многоквартирных домах</h2>
+<p class="text-muted mb-3">Основные правила содержания жилых помещений и общего имущества дома.</p>
+<a class="btn-glass btn-sm-glass" href="article-pravila-prozhivaniya.html">Читать</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">10.07.2025</span>
+<h2 class="fs-5 fw-bold mt-2">Инструкция по пожарной безопасности для владельцев и нанимателей квартир</h2>
+<p class="text-muted mb-3">Что должен знать каждый житель многоквартирного дома о пожарной безопасности.</p>
+<a class="btn-glass btn-sm-glass" href="article-pozharnaya-bezopasnost.html">Читать</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">20.06.2025</span>
+<h2 class="fs-5 fw-bold mt-2">Как можно оплатить жилищно-коммунальные услуги</h2>
+<p class="text-muted mb-3">Способы оплаты: интернет-банк, портал ГИС ЖКХ, кассы и терминалы.</p>
+<a class="btn-glass btn-sm-glass" href="article-oplata-zhku.html">Читать</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">12.05.2025</span>
+<h2 class="fs-5 fw-bold mt-2">Порядок начислений за коммунальные услуги</h2>
+<p class="text-muted mb-3">Как формируется плата: нормативы, показания приборов учёта, общедомовые нужды.</p>
+<a class="btn-glass btn-sm-glass" href="article-poryadok-nachislenij.html">Читать</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">05.04.2025</span>
+<h2 class="fs-5 fw-bold mt-2">Платные услуги</h2>
+<p class="text-muted mb-3">Дополнительные услуги по заявкам жителей и их стоимость.</p>
+<a class="btn-glass btn-sm-glass" href="article-platnye-uslugi.html">Читать</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">18.03.2025</span>
+<h2 class="fs-5 fw-bold mt-2">Лицензия по управлению МКД</h2>
+<p class="text-muted mb-3">Сведения о лицензии на осуществление деятельности по управлению многоквартирными домами.</p>
+<a class="btn-glass btn-sm-glass" href="article-licenziya.html">Читать</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">25.02.2025</span>
+<h2 class="fs-5 fw-bold mt-2">Порядок начисления пеней за неоплату ЖКУ</h2>
+<p class="text-muted mb-3">Когда начисляются пени и как избежать задолженности.</p>
+<a class="btn-glass btn-sm-glass" href="article-peni.html">Читать</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">20.01.2025</span>
+<h2 class="fs-5 fw-bold mt-2">Каналы передачи показаний приборов учёта СГК</h2>
+<p class="text-muted mb-3">Как передать показания счётчиков холодной и горячей воды ресурсоснабжающей организации.</p>
+<a class="btn-glass btn-sm-glass" href="article-pokazaniya-sgk.html">Читать</a>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">10.12.2024</span>
+<h2 class="fs-5 fw-bold mt-2">О переустройстве или перепланировке помещения</h2>
+<p class="text-muted mb-3">Что нужно знать собственнику перед началом ремонтных работ.</p>
+<a class="btn-glass btn-sm-glass" href="article-pereplanirovka.html">Читать</a>
+</div>
+</div>
+</div>
+</div>
+</div><!-- /.main-content -->
+<footer class="site-footer">
+<div class="container-xxl">
+<div class="glass-panel footer-panel">
+<div class="row g-4">
+<div class="col-md-4">
+<h3 class="footer-title">ООО УК «Фрегат»</h3>
+<p class="footer-text mb-1">660005, г. Красноярск, ул. Краснодарская, д. 8, пом. 186</p>
+<p class="footer-text mb-1">Телефон: +7 (391) 288-30-90</p>
+<p class="footer-text mb-0">Электронная почта: uk.fregat@mail.ru</p>
+</div>
+<div class="col-md-4">
+<h3 class="footer-title">Разделы сайта</h3>
+<ul class="footer-links">
+<li><a href="houses.html">Дома в управлении</a></li>
+<li><a href="disclosure.html">Раскрытие информации</a></li>
+<li><a href="feedback.html">Обратная связь</a></li>
+<li><a href="appointment.html">Записаться на приём</a></li>
+<li><a href="privacy.html">Политика обработки персональных данных</a></li>
+</ul>
+</div>
+<div class="col-md-4">
+<h3 class="footer-title">Сервисы</h3>
+<ul class="footer-links">
+<li><a href="cabinet.html">Личный кабинет</a></li>
+<li><a href="news.html">Новости и объявления</a></li>
+<li><a href="info.html">Общая информация</a></li>
+<li><a href="gallery.html">Фотогалерея</a></li>
+</ul>
+</div>
+</div>
+<hr class="footer-sep"/>
+<div class="d-flex flex-wrap justify-content-between gap-2 footer-bottom">
+<span>© 2009–2026 ООО УК «Фрегат». Все права защищены.</span>
+<span>Аварийно-диспетчерская служба — круглосуточно</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- /.page-canvas -->
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/static-app.js"></script></body>
+</html>

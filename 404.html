@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Страница не найдена — ООО УК «Фрегат»</title>
+<style>
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+        color: #17202e;
+        background:
+            radial-gradient(1100px 620px at 8% -4%, rgba(10, 132, 255, 0.20), transparent 60%),
+            radial-gradient(900px 560px at 96% 6%, rgba(255, 122, 69, 0.13), transparent 62%),
+            radial-gradient(1200px 760px at 50% 108%, rgba(94, 92, 230, 0.16), transparent 64%),
+            linear-gradient(160deg, #eaf1fb, #f7e9f3 52%, #e7f0ec);
+    }
+    .box {
+        background: rgba(255, 255, 255, 0.6);
+        border: 1px solid rgba(255, 255, 255, 0.65);
+        border-radius: 22px;
+        box-shadow: 0 10px 34px rgba(31, 45, 70, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+        -webkit-backdrop-filter: blur(26px) saturate(1.8);
+        backdrop-filter: blur(26px) saturate(1.8);
+        max-width: 520px;
+        margin: 24px;
+        padding: 44px 48px;
+        text-align: center;
+    }
+    .code { font-size: 3.2rem; font-weight: 800; letter-spacing: -0.03em; margin: 0; color: #0a84ff; }
+    h1 { font-size: 1.5rem; font-weight: 800; margin: 10px 0 8px; }
+    p { line-height: 1.6; margin: 0 0 22px; color: #52607a; }
+    a.btn {
+        display: inline-block;
+        padding: 11px 26px;
+        border-radius: 999px;
+        font-weight: 600;
+        text-decoration: none;
+        color: #fff;
+        background: linear-gradient(180deg, rgba(10, 132, 255, 0.92), rgba(0, 102, 204, 0.92));
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        box-shadow: 0 6px 18px rgba(10, 132, 255, 0.35);
+        transition: transform .18s ease;
+    }
+    a.btn:hover { transform: translateY(-1px); }
+    @media (prefers-color-scheme: dark) {
+        body { color: #eef2fa; background:
+            radial-gradient(1100px 620px at 8% -4%, rgba(10, 132, 255, 0.25), transparent 60%),
+            radial-gradient(900px 560px at 96% 6%, rgba(255, 122, 69, 0.14), transparent 62%),
+            radial-gradient(1200px 760px at 50% 108%, rgba(94, 92, 230, 0.20), transparent 64%),
+            linear-gradient(160deg, #101725, #1b1430 52%, #0c1d22); }
+        .box { background: rgba(28, 34, 48, 0.6); border-color: rgba(255, 255, 255, 0.14);
+               box-shadow: 0 10px 36px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
+        p { color: #a7b2c8; }
+    }
+</style>
+</head>
+<body>
+<div class="box">
+    <p class="code">404</p>
+    <h1>Страница не найдена</h1>
+    <p>Возможно, адрес введён с ошибкой или страница была перемещена.</p>
+    <a class="btn" id="homeLink" href="/">На главную</a>
+</div>
+<script>
+/* Определение базового пути сайта (для размещения в подкаталоге GitHub Pages) */
+(function () {
+    var probe = 'assets/img/favicon.svg';
+    function tryDepth(d) {
+        return new Promise(function (resolve) {
+            var img = new Image();
+            img.onload = function () { resolve(d); };
+            img.onerror = function () { resolve(-1); };
+            img.src = new Array(d + 1).join('../') + probe;
+        });
+    }
+    function next(d) {
+        if (d > 7) { return; }
+        tryDepth(d).then(function (ok) {
+            if (ok < 0) { next(d + 1); return; }
+            document.getElementById('homeLink').href =
+                new Array(d + 1).join('../') + 'index.html';
+        });
+    }
+    next(0);
+})();
+</script>
+</body>
+</html>

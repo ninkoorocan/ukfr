@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Новости и объявления — ООО УК «Фрегат»</title>
+<meta content="Новости и объявления управляющей компании ООО УК «Фрегат» (Красноярск): официальная информация, памятки для жителей, объявления о работах и собраниях." name="description"/>
+<meta content="новости УК Фрегат, объявления ЖКХ Красноярск, памятки жителям, собрания собственников" name="keywords"/>
+<meta content="ООО «Управляющая компания «Фрегат»" name="author"/>
+<link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/vendor/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<script>
+// Ранняя установка темы из localStorage — без мерцания при загрузке
+(function () {
+    try {
+        var t = localStorage.getItem('fregat-theme')
+            || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('fregat-a11y') === '1') {
+            document.documentElement.setAttribute('data-a11y', '1');
+        }
+    } catch (e) { /* localStorage недоступен */ }
+})();
+</script>
+</head>
+<body data-static-page="news">
+<a class="visually-hidden-focusable" href="#main">Перейти к основному содержанию</a>
+<div class="page-canvas">
+<header class="site-topbar">
+<div class="container-xxl">
+<nav class="glass-nav navbar navbar-expand-lg">
+<a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+<img alt="Логотип ООО УК «Фрегат»" height="34" src="assets/img/logo.svg" width="34"/>
+<span class="brand-text">УК «Фрегат»</span>
+</a>
+<div class="d-flex align-items-center gap-2 topbar-actions order-lg-3 ms-auto ms-lg-0">
+<button aria-pressed="false" class="icon-btn" id="a11yToggle" title="Версия для слабовидящих" type="button">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20">
+<circle cx="12" cy="5" r="2.4"></circle><path d="M4.5 9.5h15"></path>
+<path d="M9 9.5v10M15 9.5v10M9 13.5h6"></path>
+</svg>
+</button>
+<button aria-pressed="false" class="icon-btn" id="themeToggle" title="Светлая и тёмная тема" type="button">
+<svg aria-hidden="true" class="icon-sun" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20">
+<circle cx="12" cy="12" r="4"></circle>
+<path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"></path>
+</svg>
+<svg aria-hidden="true" class="icon-moon" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20">
+<path d="M20 13.5A8 8 0 1 1 10.5 4 6.5 6.5 0 0 0 20 13.5z"></path>
+</svg>
+</button>
+<a class="btn-glass btn-glass-primary btn-sm-glass" data-auth-link="1" href="login.html">Войти</a>
+</div>
+<button aria-controls="mobileNav" aria-label="Открыть меню" class="navbar-toggler glass-toggler order-lg-4" data-bs-target="#mobileNav" data-bs-toggle="offcanvas" type="button">
+<span></span><span></span><span></span>
+</button>
+<div class="collapse navbar-collapse order-lg-2 flex-lg-grow-1">
+<ul class="navbar-nav mx-auto gap-1">
+<li class="nav-item">
+<a class="nav-link" href="index.html">Главная</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="about.html">О компании</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="houses.html">Дома</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" href="news.html">Новости</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="info.html">Информация</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="disclosure.html">Раскрытие информации</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="gallery.html">Галерея</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="contacts.html">Контакты</a>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+</header>
+<div aria-label="Меню сайта" class="offcanvas offcanvas-end glass-offcanvas" id="mobileNav" tabindex="-1">
+<div class="offcanvas-header">
+<span class="brand-text">УК «Фрегат»</span>
+<button aria-label="Закрыть" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body">
+<ul class="nav flex-column gap-1">
+<li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">О компании</a></li>
+<li class="nav-item"><a class="nav-link" href="houses.html">Дома</a></li>
+<li class="nav-item"><a class="nav-link" href="news.html">Новости</a></li>
+<li class="nav-item"><a class="nav-link" href="info.html">Информация</a></li>
+<li class="nav-item"><a class="nav-link" href="disclosure.html">Раскрытие информации</a></li>
+<li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+<li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+<li class="nav-item"><a class="nav-link" data-auth-link="1" href="cabinet.html">Личный кабинет</a></li>
+</ul>
+</div>
+</div>
+<div class="container-xxl main-content" id="main">
+<h1 class="section-title">Новости и объявления</h1>
+<p class="section-sub">Официальная информация для жителей домов, находящихся в управлении ООО УК «Фрегат».</p>
+<div class="row g-4">
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">27.07.2026</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Служи по контракте в вооружённых силах</h2>
+<p class="text-muted mb-0">Информация для граждан, рассматривающих вопрос прохождения военной службы по контракту. Подробные условия, размер денежного довольствия и порядок оформления можно уточнить в пунктах отбора на военную службу по контракту, а также на официальном портале Министерства обороны Российской Федерации.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">18.02.2026</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">По поручению прокуратуры Красноярского края</h2>
+<p class="text-muted mb-0">Управляющая компания доводит до сведения жителей информацию, распространяемую по поручению прокуратуры Красноярского края, о порядке взаимодействия граждан с органами прокуратуры и о мерах правового просвещения в сфере жилищно-коммунального хозяйства.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">18.02.2026</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Видеоролик о противодействии мошенничеству</h2>
+<p class="text-muted mb-0">Обращаем внимание жителей на видеоролик о типовых схемах телефонного и интернет-мошенничества. Никогда не сообщайте посторонним данные банковских карт, коды из СМС и платёжные реквизиты. Сотрудники управляющей компании не запрашивают подобную информацию.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">15.11.2025</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Платные услуги</h2>
+<p class="text-muted mb-0">Обновлён прейскурант платных услуг управляющей компании: прочистка канализации, замена и ремонт санитарно-технического оборудования, дополнительные работы по заявкам жителей. Ознакомиться с прайс-листом можно в разделе «Общая информация» и в офисе компании.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">11.11.2025</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Памятка по противодействию диверсионно-террористическим угрозам</h2>
+<p class="text-muted mb-0">В целях обеспечения безопасности размещена памятка о действиях граждан при обнаружении подозрительных предметов и о порядке информирования правоохранительных органов. Просьба внимательно ознакомиться и соблюдать указанные правила.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">24.07.2024</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Капитальный ремонт: как оплатить взнос</h2>
+<p class="text-muted mb-0">Разъяснён порядок уплаты взноса на капитальный ремонт общего имущества многоквартирных домов: способы оплаты, реквизиты регионального оператора, ответы на типовые вопросы жителей о начислениях.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">03.04.2024</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Гарантийное обслуживание</h2>
+<p class="text-muted mb-0">С 01.04.2024 года изменился номер гарантийного отдела подрядной организации СК «СибЛидер»: +7 (391) 276-82-97. По указанному номеру принимаются обращения по вопросам гарантийного ремонта выполненных работ.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">25.03.2024</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Делаем город комфортнее</h2>
+<p class="text-muted mb-0">Жители могут выбирать общественные территории и дизайн-проекты благоустройства, следить за реализацией победивших проектов и участвовать в развитии своего города. Информация о голосовании размещена на портале городских инициатив.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">26.02.2024</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Осторожно, мошенники!</h2>
+<p class="text-muted mb-0">Учащаются случаи звонков от «сотрудников управляющей компании» с просьбой сообщить данные лицевого счёта или произвести перевод. Напоминаем: все расчёты производятся по официальным платёжным документам, а сотрудники УК не принимают оплату наличными на дом.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">21.11.2023</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">СГК: как рассчитывается плата за тепло и воду</h2>
+<p class="text-muted mb-0">Присоединяйтесь к телеграм-каналу директора теплосбытового подразделения СГК Константина Бородина: как рассчитывается плата за тепло и воду, за что отвечает УК, а за что — СГК, как сделать поверку счётчиков и многое другое. На вопросы в комментариях оперативно отвечают специалисты теплосбыта.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">09.11.2023</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Встреча с дикими животными</h2>
+<p class="text-muted mb-0">Памятка о поведении при встрече с дикими животными на городских и пригородных территориях: чего нельзя делать, кому сообщать и как защитить детей и домашних животных.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">29.08.2023</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Администрация Кировского района приглашает советы домов</h2>
+<p class="text-muted mb-0">Администрация Кировского района приглашает советы домов и неравнодушных жителей на заседание, которое состоится 30.08.2023 в 17:00 в актовом зале по адресу: ул. Вавилова, 56.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">26.05.2023</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Уличный кинотеатр</h2>
+<p class="text-muted mb-0">27 мая на набережной за ТЦ «Красноярье» состоится открытие уличного кинотеатра в рамках проекта «Мама, я в кино!». В программе: показ фильма «Чебурашка», выступление музыкальной группы, интерактивы и фотозоны. Начало работы площадок — в 20:00, кинопоказ — в 21:30. Вход свободный.</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">27.03.2023</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Уведомление о продлении срока действия лицензии</h2>
+<p class="text-muted mb-0">Размещено уведомление о продлении срока действия лицензии на осуществление предпринимательской деятельности по управлению многоквартирными домами. Документ доступен для ознакомления в разделе «Раскрытие информации».</p>
+</div>
+</article>
+<article class="col-md-6 col-lg-4">
+<div class="glass-card hover-lift h-100">
+<span class="news-date">19.01.2023</span>
+<h2 class="fs-5 fw-bold mt-2 mb-2">Памятка о соблюдении мер пожарной безопасности в жилье</h2>
+<p class="text-muted mb-0">Напоминаем основные правила пожарной безопасности в жилых помещениях: не оставляйте без присмотра включённые электроприборы, не используйте открытый огонь в подъездах, следите за исправностью проводки. Полная памятка — в разделе «Общая информация».</p>
+</div>
+</article>
+</div>
+</div>
+</div><!-- /.main-content -->
+<footer class="site-footer">
+<div class="container-xxl">
+<div class="glass-panel footer-panel">
+<div class="row g-4">
+<div class="col-md-4">
+<h3 class="footer-title">ООО УК «Фрегат»</h3>
+<p class="footer-text mb-1">660005, г. Красноярск, ул. Краснодарская, д. 8, пом. 186</p>
+<p class="footer-text mb-1">Телефон: +7 (391) 288-30-90</p>
+<p class="footer-text mb-0">Электронная почта: uk.fregat@mail.ru</p>
+</div>
+<div class="col-md-4">
+<h3 class="footer-title">Разделы сайта</h3>
+<ul class="footer-links">
+<li><a href="houses.html">Дома в управлении</a></li>
+<li><a href="disclosure.html">Раскрытие информации</a></li>
+<li><a href="feedback.html">Обратная связь</a></li>
+<li><a href="appointment.html">Записаться на приём</a></li>
+<li><a href="privacy.html">Политика обработки персональных данных</a></li>
+</ul>
+</div>
+<div class="col-md-4">
+<h3 class="footer-title">Сервисы</h3>
+<ul class="footer-links">
+<li><a href="cabinet.html">Личный кабинет</a></li>
+<li><a href="news.html">Новости и объявления</a></li>
+<li><a href="info.html">Общая информация</a></li>
+<li><a href="gallery.html">Фотогалерея</a></li>
+</ul>
+</div>
+</div>
+<hr class="footer-sep"/>
+<div class="d-flex flex-wrap justify-content-between gap-2 footer-bottom">
+<span>© 2009–2026 ООО УК «Фрегат». Все права защищены.</span>
+<span>Аварийно-диспетчерская служба — круглосуточно</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- /.page-canvas -->
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/static-app.js"></script></body>
+</html>

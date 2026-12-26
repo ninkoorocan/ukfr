@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>О компании — ООО УК «Фрегат», Красноярск</title>
+<meta content="ООО «УК «Фрегат»: цели и принципы работы управляющей компании, лицензия на управление многоквартирными домами, контакты офиса в Красноярске." name="description"/>
+<meta content="о компании, УК Фрегат Красноярск, лицензия МКД, управляющая компания, цели и принципы" name="keywords"/>
+<meta content="ООО «Управляющая компания «Фрегат»" name="author"/>
+<link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/vendor/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<script>
+// Ранняя установка темы из localStorage — без мерцания при загрузке
+(function () {
+    try {
+        var t = localStorage.getItem('fregat-theme')
+            || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+        if (localStorage.getItem('fregat-a11y') === '1') {
+            document.documentElement.setAttribute('data-a11y', '1');
+        }
+    } catch (e) { /* localStorage недоступен */ }
+})();
+</script>
+</head>
+<body data-static-page="about">
+<a class="visually-hidden-focusable" href="#main">Перейти к основному содержанию</a>
+<div class="page-canvas">
+<header class="site-topbar">
+<div class="container-xxl">
+<nav class="glass-nav navbar navbar-expand-lg">
+<a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+<img alt="Логотип ООО УК «Фрегат»" height="34" src="assets/img/logo.svg" width="34"/>
+<span class="brand-text">УК «Фрегат»</span>
+</a>
+<div class="d-flex align-items-center gap-2 topbar-actions order-lg-3 ms-auto ms-lg-0">
+<button aria-pressed="false" class="icon-btn" id="a11yToggle" title="Версия для слабовидящих" type="button">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20">
+<circle cx="12" cy="5" r="2.4"></circle><path d="M4.5 9.5h15"></path>
+<path d="M9 9.5v10M15 9.5v10M9 13.5h6"></path>
+</svg>
+</button>
+<button aria-pressed="false" class="icon-btn" id="themeToggle" title="Светлая и тёмная тема" type="button">
+<svg aria-hidden="true" class="icon-sun" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20">
+<circle cx="12" cy="12" r="4"></circle>
+<path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"></path>
+</svg>
+<svg aria-hidden="true" class="icon-moon" fill="none" height="20" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="20">
+<path d="M20 13.5A8 8 0 1 1 10.5 4 6.5 6.5 0 0 0 20 13.5z"></path>
+</svg>
+</button>
+<a class="btn-glass btn-glass-primary btn-sm-glass" data-auth-link="1" href="login.html">Войти</a>
+</div>
+<button aria-controls="mobileNav" aria-label="Открыть меню" class="navbar-toggler glass-toggler order-lg-4" data-bs-target="#mobileNav" data-bs-toggle="offcanvas" type="button">
+<span></span><span></span><span></span>
+</button>
+<div class="collapse navbar-collapse order-lg-2 flex-lg-grow-1">
+<ul class="navbar-nav mx-auto gap-1">
+<li class="nav-item">
+<a class="nav-link" href="index.html">Главная</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" href="about.html">О компании</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="houses.html">Дома</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="news.html">Новости</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="info.html">Информация</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="disclosure.html">Раскрытие информации</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="gallery.html">Галерея</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="contacts.html">Контакты</a>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+</header>
+<div aria-label="Меню сайта" class="offcanvas offcanvas-end glass-offcanvas" id="mobileNav" tabindex="-1">
+<div class="offcanvas-header">
+<span class="brand-text">УК «Фрегат»</span>
+<button aria-label="Закрыть" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body">
+<ul class="nav flex-column gap-1">
+<li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">О компании</a></li>
+<li class="nav-item"><a class="nav-link" href="houses.html">Дома</a></li>
+<li class="nav-item"><a class="nav-link" href="news.html">Новости</a></li>
+<li class="nav-item"><a class="nav-link" href="info.html">Информация</a></li>
+<li class="nav-item"><a class="nav-link" href="disclosure.html">Раскрытие информации</a></li>
+<li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+<li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+<li class="nav-item"><a class="nav-link" data-auth-link="1" href="cabinet.html">Личный кабинет</a></li>
+</ul>
+</div>
+</div>
+<div class="container-xxl main-content" id="main">
+<h1 class="section-title">О нашей управляющей компании</h1>
+<p class="section-sub">ООО «Управляющая компания «Фрегат» — Красноярск</p>
+<div class="row g-4">
+<div class="col-lg-7">
+<div class="glass-card mb-4">
+<p>Уважаемый собственник!</p>
+<p>Целью ежедневной добросовестной работы сотрудников УК «Фрегат» является создание
+                и поддержание комфортной среды как в вашей квартире, так и за её пределами. Для этого
+                мы добиваемся чистоты в подъездах и на придомовой территории, ухаживаем за элементами
+                благоустройства, озеленения, детскими и спортивными площадками, поддерживаем исправное
+                состояние конструктивных элементов и инженерного оборудования вашего дома,
+                осуществляем аварийно-диспетчерскую поддержку.</p>
+<p>Результат этой работы никогда не будет полным без бережного отношения жителей
+                к общедомовому имуществу, добрососедских отношений и конструктивной работы вместе
+                с нами как с ответственным собственником во всех ситуациях: при принятии решений
+                на общих собраниях, при контроле качества нашей работы и её своевременной оплаты.</p>
+<p class="mb-0">Мы всегда стремимся к тому, чтобы ваши дома были лучшими в городе.
+                Наш коллектив давно и профессионально занимается своей работой и вместе с вами
+                рассчитывает на долгое взаимное сотрудничество.</p>
+</div>
+<h2 class="section-title">Принципы работы</h2>
+<div class="row g-3 mb-2">
+<div class="col-md-6">
+<div class="glass-soft h-100 p-3">
+<h3 class="fs-6 fw-bold">Прозрачность</h3>
+<p class="mb-0 text-muted">Раскрытие информации в соответствии с Постановлением Правительства РФ № 731 и ответы на все вопросы жителей о начислениях.</p>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-soft h-100 p-3">
+<h3 class="fs-6 fw-bold">Оперативность</h3>
+<p class="mb-0 text-muted">Круглосуточная аварийно-диспетчерская служба и контролируемые сроки выполнения заявок.</p>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-soft h-100 p-3">
+<h3 class="fs-6 fw-bold">Профессионализм</h3>
+<p class="mb-0 text-muted">Собственные специалисты и проверенные подрядные организации с гарантией на выполненные работы.</p>
+</div>
+</div>
+<div class="col-md-6">
+<div class="glass-soft h-100 p-3">
+<h3 class="fs-6 fw-bold">Диалог с собственниками</h3>
+<p class="mb-0 text-muted">Ежегодные отчёты, работа советов домов и личный приём граждан руководством компании.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-lg-5">
+<div class="glass-card mb-4">
+<h3>Основные сведения</h3>
+<table class="glass-table mt-2">
+<tbody>
+<tr><td class="text-muted">Наименование</td><td>ООО «Управляющая компания «Фрегат»</td></tr>
+<tr><td class="text-muted">Деятельность</td><td>Управление многоквартирными домами, содержание и ремонт общего имущества</td></tr>
+<tr><td class="text-muted">Лицензия</td><td>Лицензия на управление МКД, выданная органом жилищного надзора</td></tr>
+<tr><td class="text-muted">Объекты в управлении</td><td>37 объектов (жилые дома и паркинги)</td></tr>
+<tr><td class="text-muted">Адрес офиса</td><td>660005, г. Красноярск, ул. Краснодарская, д. 8, пом. 186</td></tr>
+<tr><td class="text-muted">Телефон</td><td>+7 (391) 288-30-90</td></tr>
+<tr><td class="text-muted">Электронная почта</td><td>uk.fregat@mail.ru</td></tr>
+<tr><td class="text-muted">Сайт</td><td>uk-fregat.ru</td></tr>
+</tbody>
+</table>
+<a class="btn-glass btn-glass-primary mt-3" href="disclosure.html">Раскрытие информации</a>
+</div>
+<div class="glass-card">
+<h3>Полезные документы</h3>
+<ul class="footer-links mt-3">
+<li><a href="article-licenziya.html">Лицензия по управлению МКД</a></li>
+<li><a href="article-pravila-prozhivaniya.html">Правила проживания в многоквартирных домах</a></li>
+<li><a href="article-pozharnaya-bezopasnost.html">Инструкция по пожарной безопасности</a></li>
+<li><a href="privacy.html">Политика обработки персональных данных</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div><!-- /.main-content -->
+<footer class="site-footer">
+<div class="container-xxl">
+<div class="glass-panel footer-panel">
+<div class="row g-4">
+<div class="col-md-4">
+<h3 class="footer-title">ООО УК «Фрегат»</h3>
+<p class="footer-text mb-1">660005, г. Красноярск, ул. Краснодарская, д. 8, пом. 186</p>
+<p class="footer-text mb-1">Телефон: +7 (391) 288-30-90</p>
+<p class="footer-text mb-0">Электронная почта: uk.fregat@mail.ru</p>
+</div>
+<div class="col-md-4">
+<h3 class="footer-title">Разделы сайта</h3>
+<ul class="footer-links">
+<li><a href="houses.html">Дома в управлении</a></li>
+<li><a href="disclosure.html">Раскрытие информации</a></li>
+<li><a href="feedback.html">Обратная связь</a></li>
+<li><a href="appointment.html">Записаться на приём</a></li>
+<li><a href="privacy.html">Политика обработки персональных данных</a></li>
+</ul>
+</div>
+<div class="col-md-4">
+<h3 class="footer-title">Сервисы</h3>
+<ul class="footer-links">
+<li><a href="cabinet.html">Личный кабинет</a></li>
+<li><a href="news.html">Новости и объявления</a></li>
+<li><a href="info.html">Общая информация</a></li>
+<li><a href="gallery.html">Фотогалерея</a></li>
+</ul>
+</div>
+</div>
+<hr class="footer-sep"/>
+<div class="d-flex flex-wrap justify-content-between gap-2 footer-bottom">
+<span>© 2009–2026 ООО УК «Фрегат». Все права защищены.</span>
+<span>Аварийно-диспетчерская служба — круглосуточно</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- /.page-canvas -->
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/static-app.js"></script></body>
+</html>
